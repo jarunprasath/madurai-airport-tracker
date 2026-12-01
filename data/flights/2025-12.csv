@@ -1,39 +1,973 @@
 date,direction,flight_no,airline,airline_iata,airline_icao,status,is_cargo,is_international,aircraft_model,aircraft_reg,other_iata,other_icao,other_name,other_city,other_country,sched_local,revised_local,actual_local,source
-2025-12-01,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRO,BLR,VOBL,Bangalore,,IN,2025-12-01 07:30+05:30,,,AeroDataBox
-2025-12-01,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,,IN,2025-12-01 07:35+05:30,,,AeroDataBox
-2025-12-01,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRO,BLR,VOBL,Bangalore,,IN,2025-12-01 07:50+05:30,,,AeroDataBox
-2025-12-01,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,,IN,2025-12-01 08:05+05:30,,,AeroDataBox
-2025-12-01,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,,IN,2025-12-01 08:20+05:30,,,AeroDataBox
-2025-12-01,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A321 NEO,VT-IUM,DEL,VIDP,New Delhi,,IN,2025-12-01 08:30+05:30,,,AeroDataBox
-2025-12-01,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,,IN,2025-12-01 08:50+05:30,,,AeroDataBox
-2025-12-01,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,,IN,2025-12-01 09:05+05:30,,,AeroDataBox
-2025-12-01,arrival,6E7167,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,,IN,2025-12-01 09:35+05:30,,,AeroDataBox
-2025-12-01,departure,6E7196,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,,IN,2025-12-01 10:00+05:30,,,AeroDataBox
-2025-12-01,arrival,SG24,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,,AE,2025-12-01 11:10+05:30,,,AeroDataBox
-2025-12-01,arrival,6E7185,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,,IN,2025-12-01 11:35+05:30,,,AeroDataBox
-2025-12-01,departure,6E7135,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,,IN,2025-12-01 11:55+05:30,,,AeroDataBox
-2025-12-01,departure,SG23,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,,AE,2025-12-01 12:10+05:30,,,AeroDataBox
-2025-12-01,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,,IN,2025-12-01 12:20+05:30,,,AeroDataBox
-2025-12-01,arrival,6E7207,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRL,BLR,VOBL,Bangalore,,IN,2025-12-01 12:50+05:30,,,AeroDataBox
-2025-12-01,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,,IN,2025-12-01 12:50+05:30,,,AeroDataBox
-2025-12-01,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,,IN,2025-12-01 13:00+05:30,,,AeroDataBox
-2025-12-01,departure,6E7163,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRL,BLR,VOBL,Bangalore,,IN,2025-12-01 13:10+05:30,,,AeroDataBox
-2025-12-01,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,,IN,2025-12-01 13:30+05:30,,,AeroDataBox
-2025-12-01,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,,IN,2025-12-01 13:40+05:30,,,AeroDataBox
-2025-12-01,arrival,6E1514,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,VT-ISS,AUH,OMAA,Abu Dhabi,,AE,2025-12-01 13:50+05:30,,,AeroDataBox
-2025-12-01,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,,IN,2025-12-01 14:00+05:30,,,AeroDataBox
-2025-12-01,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,,IN,2025-12-01 14:30+05:30,,,AeroDataBox
-2025-12-01,arrival,UL139,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,,LK,2025-12-01 14:40+05:30,,,AeroDataBox
-2025-12-01,departure,6E1513,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,,AUH,OMAA,Abu Dhabi,,AE,2025-12-01 14:50+05:30,,,AeroDataBox
-2025-12-01,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,,IN,2025-12-01 15:05+05:30,,,AeroDataBox
-2025-12-01,departure,UL140,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,,LK,2025-12-01 15:40+05:30,,,AeroDataBox
-2025-12-01,arrival,6E7515,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,,IN,2025-12-01 16:00+05:30,,,AeroDataBox
-2025-12-01,departure,6E7684,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,,IN,2025-12-01 16:20+05:30,,,AeroDataBox
-2025-12-01,arrival,6E7301,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,,IN,2025-12-01 17:40+05:30,,,AeroDataBox
-2025-12-01,departure,6E7593,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,,IN,2025-12-01 18:00+05:30,,,AeroDataBox
-2025-12-01,arrival,6E7181,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,,IN,2025-12-01 19:35+05:30,,,AeroDataBox
-2025-12-01,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYK,BLR,VOBL,Bangalore,,IN,2025-12-01 19:45+05:30,,,AeroDataBox
-2025-12-01,departure,6E7182,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,,IN,2025-12-01 19:55+05:30,,,AeroDataBox
-2025-12-01,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYK,BLR,VOBL,Bangalore,,IN,2025-12-01 20:05+05:30,,,AeroDataBox
-2025-12-01,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,,IN,2025-12-01 21:35+05:30,,,AeroDataBox
-2025-12-01,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,,IN,2025-12-01 21:55+05:30,,,AeroDataBox
+2025-12-01,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRO,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-01 07:30+05:30,,,AeroDataBox
+2025-12-01,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-01 07:35+05:30,,,AeroDataBox
+2025-12-01,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRO,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-01 07:50+05:30,,,AeroDataBox
+2025-12-01,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-01 08:05+05:30,,,AeroDataBox
+2025-12-01,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-01 08:20+05:30,,,AeroDataBox
+2025-12-01,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A321 NEO,VT-IUM,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-01 08:30+05:30,,,AeroDataBox
+2025-12-01,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-01 08:50+05:30,,,AeroDataBox
+2025-12-01,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-01 09:05+05:30,,,AeroDataBox
+2025-12-01,arrival,6E7167,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-01 09:35+05:30,,,AeroDataBox
+2025-12-01,departure,6E7196,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-01 10:00+05:30,,,AeroDataBox
+2025-12-01,arrival,SG24,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,Dubai,AE,2025-12-01 11:10+05:30,,,AeroDataBox
+2025-12-01,arrival,6E7185,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-01 11:35+05:30,,,AeroDataBox
+2025-12-01,departure,6E7135,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-01 11:55+05:30,,,AeroDataBox
+2025-12-01,departure,SG23,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,Dubai,AE,2025-12-01 12:10+05:30,,,AeroDataBox
+2025-12-01,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-01 12:20+05:30,,,AeroDataBox
+2025-12-01,arrival,6E7207,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRL,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-01 12:50+05:30,,,AeroDataBox
+2025-12-01,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-01 12:50+05:30,,,AeroDataBox
+2025-12-01,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-01 13:00+05:30,,,AeroDataBox
+2025-12-01,departure,6E7163,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRL,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-01 13:10+05:30,,,AeroDataBox
+2025-12-01,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-01 13:30+05:30,,,AeroDataBox
+2025-12-01,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-01 13:40+05:30,,,AeroDataBox
+2025-12-01,arrival,6E1514,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,VT-ISS,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-01 13:50+05:30,,,AeroDataBox
+2025-12-01,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-01 14:00+05:30,,,AeroDataBox
+2025-12-01,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-01 14:30+05:30,,,AeroDataBox
+2025-12-01,arrival,UL139,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-01 14:40+05:30,,,AeroDataBox
+2025-12-01,departure,6E1513,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-01 14:50+05:30,,,AeroDataBox
+2025-12-01,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-01 15:05+05:30,,,AeroDataBox
+2025-12-01,departure,UL140,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-01 15:40+05:30,,,AeroDataBox
+2025-12-01,arrival,6E7515,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-01 16:00+05:30,,,AeroDataBox
+2025-12-01,departure,6E7684,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-01 16:20+05:30,,,AeroDataBox
+2025-12-01,arrival,6E7301,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-01 17:40+05:30,,,AeroDataBox
+2025-12-01,departure,6E7593,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-01 18:00+05:30,,,AeroDataBox
+2025-12-01,arrival,6E7181,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-01 19:35+05:30,,,AeroDataBox
+2025-12-01,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYK,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-01 19:45+05:30,,,AeroDataBox
+2025-12-01,departure,6E7182,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-01 19:55+05:30,,,AeroDataBox
+2025-12-01,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYK,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-01 20:05+05:30,,,AeroDataBox
+2025-12-01,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-01 21:35+05:30,,,AeroDataBox
+2025-12-01,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-01 21:55+05:30,,,AeroDataBox
+2025-12-02,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYK,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-02 07:30+05:30,,,AeroDataBox
+2025-12-02,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-02 07:35+05:30,,,AeroDataBox
+2025-12-02,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYK,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-02 07:50+05:30,,,AeroDataBox
+2025-12-02,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-02 08:05+05:30,,,AeroDataBox
+2025-12-02,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISL,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-02 08:20+05:30,,,AeroDataBox
+2025-12-02,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,VT-IUK,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-02 08:30+05:30,,,AeroDataBox
+2025-12-02,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISL,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-02 08:50+05:30,,,AeroDataBox
+2025-12-02,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-02 09:05+05:30,,,AeroDataBox
+2025-12-02,arrival,UL137,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-02 09:15+05:30,,,AeroDataBox
+2025-12-02,arrival,6E7167,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-02 09:35+05:30,,,AeroDataBox
+2025-12-02,departure,6E7196,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-02 10:00+05:30,,,AeroDataBox
+2025-12-02,departure,UL138,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-02 10:15+05:30,,,AeroDataBox
+2025-12-02,arrival,SG24,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-02 11:10+05:30,,,AeroDataBox
+2025-12-02,arrival,6E7185,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-02 11:35+05:30,,,AeroDataBox
+2025-12-02,departure,6E7135,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-02 11:55+05:30,,,AeroDataBox
+2025-12-02,departure,SG23,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-02 12:10+05:30,,,AeroDataBox
+2025-12-02,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISR,BOM,VABB,Mumbai,Mumbai,IN,2025-12-02 12:20+05:30,,,AeroDataBox
+2025-12-02,arrival,6E7207,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYA,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-02 12:50+05:30,,,AeroDataBox
+2025-12-02,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-02 12:50+05:30,,,AeroDataBox
+2025-12-02,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-02 13:00+05:30,,,AeroDataBox
+2025-12-02,departure,6E7163,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYA,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-02 13:10+05:30,,,AeroDataBox
+2025-12-02,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-02 13:40+05:30,,,AeroDataBox
+2025-12-02,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-02 13:55+05:30,,,AeroDataBox
+2025-12-02,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-02 14:00+05:30,,,AeroDataBox
+2025-12-02,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-02 14:30+05:30,,,AeroDataBox
+2025-12-02,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-02 15:05+05:30,,,AeroDataBox
+2025-12-02,arrival,6E7515,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-02 16:00+05:30,,,AeroDataBox
+2025-12-02,departure,6E7684,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-02 16:20+05:30,,,AeroDataBox
+2025-12-02,arrival,6E7301,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-02 17:40+05:30,,,AeroDataBox
+2025-12-02,departure,6E7593,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-02 18:00+05:30,,,AeroDataBox
+2025-12-02,arrival,6E7181,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-02 19:35+05:30,,,AeroDataBox
+2025-12-02,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYK,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-02 19:45+05:30,,,AeroDataBox
+2025-12-02,departure,6E7182,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-02 19:55+05:30,,,AeroDataBox
+2025-12-02,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYK,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-02 20:05+05:30,,,AeroDataBox
+2025-12-02,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-02 21:35+05:30,,,AeroDataBox
+2025-12-02,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,ATR 72,VT-IYB,MAA,VOMM,Chennai,Chennai,IN,2025-12-02 21:55+05:30,,,AeroDataBox
+2025-12-03,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYI,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-03 07:30+05:30,,,AeroDataBox
+2025-12-03,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-03 07:35+05:30,,,AeroDataBox
+2025-12-03,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYI,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-03 07:50+05:30,,,AeroDataBox
+2025-12-03,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-03 08:05+05:30,,,AeroDataBox
+2025-12-03,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-03 08:20+05:30,,,AeroDataBox
+2025-12-03,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A321 NEO,VT-IUK,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-03 08:30+05:30,,,AeroDataBox
+2025-12-03,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-03 08:50+05:30,,,AeroDataBox
+2025-12-03,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-03 09:05+05:30,,,AeroDataBox
+2025-12-03,arrival,6E7167,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-03 09:35+05:30,,,AeroDataBox
+2025-12-03,departure,6E7196,IndiGo,6E,IGO,Unknown,False,False,ATR 72,VT-IYF,MAA,VOMM,Chennai,Chennai,IN,2025-12-03 10:00+05:30,,,AeroDataBox
+2025-12-03,arrival,SG24,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-03 11:10+05:30,,,AeroDataBox
+2025-12-03,arrival,6E7185,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-03 11:35+05:30,,,AeroDataBox
+2025-12-03,departure,6E7135,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-03 11:55+05:30,,,AeroDataBox
+2025-12-03,departure,SG23,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-03 12:10+05:30,,,AeroDataBox
+2025-12-03,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IAO,BOM,VABB,Mumbai,Mumbai,IN,2025-12-03 12:20+05:30,,,AeroDataBox
+2025-12-03,arrival,6E7207,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRL,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-03 12:50+05:30,,,AeroDataBox
+2025-12-03,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-03 12:50+05:30,,,AeroDataBox
+2025-12-03,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-03 13:00+05:30,,,AeroDataBox
+2025-12-03,departure,6E7163,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRL,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-03 13:10+05:30,,,AeroDataBox
+2025-12-03,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-03 13:30+05:30,,,AeroDataBox
+2025-12-03,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-03 13:40+05:30,,,AeroDataBox
+2025-12-03,arrival,6E1514,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,VT-ISC,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-03 13:50+05:30,,,AeroDataBox
+2025-12-03,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-03 14:00+05:30,,,AeroDataBox
+2025-12-03,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-03 14:30+05:30,,,AeroDataBox
+2025-12-03,arrival,UL139,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-03 14:40+05:30,,,AeroDataBox
+2025-12-03,departure,6E1513,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-03 14:50+05:30,,,AeroDataBox
+2025-12-03,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-03 15:05+05:30,,,AeroDataBox
+2025-12-03,arrival,6E7515,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-03 16:00+05:30,,,AeroDataBox
+2025-12-03,departure,UL140,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,4R-ABO,CMB,VCBI,Colombo,Colombo,LK,2025-12-03 16:20+05:30,,,AeroDataBox
+2025-12-03,departure,6E7684,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-03 16:20+05:30,,,AeroDataBox
+2025-12-03,arrival,6E7301,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-03 17:40+05:30,,,AeroDataBox
+2025-12-03,departure,6E7593,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-03 18:00+05:30,,,AeroDataBox
+2025-12-03,arrival,6E7181,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-03 19:35+05:30,,,AeroDataBox
+2025-12-03,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRR,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-03 19:45+05:30,,,AeroDataBox
+2025-12-03,departure,6E7182,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-03 19:55+05:30,,,AeroDataBox
+2025-12-03,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRR,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-03 20:05+05:30,,,AeroDataBox
+2025-12-03,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-03 21:35+05:30,,,AeroDataBox
+2025-12-03,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-03 21:55+05:30,,,AeroDataBox
+2025-12-04,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRR,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-04 07:30+05:30,,,AeroDataBox
+2025-12-04,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-04 07:35+05:30,,,AeroDataBox
+2025-12-04,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRR,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-04 07:50+05:30,,,AeroDataBox
+2025-12-04,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-04 08:05+05:30,,,AeroDataBox
+2025-12-04,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-04 08:20+05:30,,,AeroDataBox
+2025-12-04,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,VT-IUM,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-04 08:30+05:30,,,AeroDataBox
+2025-12-04,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-04 08:50+05:30,,,AeroDataBox
+2025-12-04,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-04 09:05+05:30,,,AeroDataBox
+2025-12-04,arrival,6E7167,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-04 09:35+05:30,,,AeroDataBox
+2025-12-04,departure,6E7196,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-04 10:00+05:30,,,AeroDataBox
+2025-12-04,arrival,SG24,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-04 11:10+05:30,,,AeroDataBox
+2025-12-04,arrival,6E7185,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-04 11:35+05:30,,,AeroDataBox
+2025-12-04,departure,6E7135,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-04 11:55+05:30,,,AeroDataBox
+2025-12-04,departure,SG23,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-04 12:10+05:30,,,AeroDataBox
+2025-12-04,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISY,BOM,VABB,Mumbai,Mumbai,IN,2025-12-04 12:20+05:30,,,AeroDataBox
+2025-12-04,arrival,6E7207,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRE,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-04 12:50+05:30,,,AeroDataBox
+2025-12-04,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-04 12:50+05:30,,,AeroDataBox
+2025-12-04,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-04 13:00+05:30,,,AeroDataBox
+2025-12-04,departure,6E7163,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRE,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-04 13:10+05:30,,,AeroDataBox
+2025-12-04,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,VT-TQG,MAA,VOMM,Chennai,Chennai,IN,2025-12-04 13:30+05:30,,,AeroDataBox
+2025-12-04,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-04 13:40+05:30,,,AeroDataBox
+2025-12-04,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-04 14:00+05:30,,,AeroDataBox
+2025-12-04,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-04 14:30+05:30,,,AeroDataBox
+2025-12-04,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-04 15:05+05:30,,,AeroDataBox
+2025-12-04,arrival,6E7515,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-04 16:00+05:30,,,AeroDataBox
+2025-12-04,departure,6E7684,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-04 16:20+05:30,,,AeroDataBox
+2025-12-04,arrival,6E7301,IndiGo,6E,IGO,Unknown,False,False,ATR 72,VT-IYC,MAA,VOMM,Chennai,Chennai,IN,2025-12-04 17:40+05:30,,,AeroDataBox
+2025-12-04,departure,6E7593,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-04 18:00+05:30,,,AeroDataBox
+2025-12-04,arrival,6E7181,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-04 19:35+05:30,,,AeroDataBox
+2025-12-04,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRR,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-04 19:45+05:30,,,AeroDataBox
+2025-12-04,departure,6E7182,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-04 19:55+05:30,,,AeroDataBox
+2025-12-04,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRR,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-04 20:05+05:30,,,AeroDataBox
+2025-12-04,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-04 21:35+05:30,,,AeroDataBox
+2025-12-04,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-04 21:55+05:30,,,AeroDataBox
+2025-12-05,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRR,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-05 07:30+05:30,,,AeroDataBox
+2025-12-05,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-05 07:35+05:30,,,AeroDataBox
+2025-12-05,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRR,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-05 07:50+05:30,,,AeroDataBox
+2025-12-05,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-05 08:05+05:30,,,AeroDataBox
+2025-12-05,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-05 08:20+05:30,,,AeroDataBox
+2025-12-05,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-05 08:30+05:30,,,AeroDataBox
+2025-12-05,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-05 08:50+05:30,,,AeroDataBox
+2025-12-05,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-05 09:05+05:30,,,AeroDataBox
+2025-12-05,arrival,UL137,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-05 09:15+05:30,,,AeroDataBox
+2025-12-05,arrival,6E7167,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-05 09:35+05:30,,,AeroDataBox
+2025-12-05,departure,6E7196,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-05 10:00+05:30,,,AeroDataBox
+2025-12-05,departure,UL138,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,4R-ABO,CMB,VCBI,Colombo,Colombo,LK,2025-12-05 10:15+05:30,,,AeroDataBox
+2025-12-05,arrival,SG24,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-05 11:10+05:30,,,AeroDataBox
+2025-12-05,arrival,6E7185,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-05 11:35+05:30,,,AeroDataBox
+2025-12-05,departure,6E7135,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-05 11:55+05:30,,,AeroDataBox
+2025-12-05,departure,SG23,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,Dubai,AE,2025-12-05 12:10+05:30,,,AeroDataBox
+2025-12-05,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISY,BOM,VABB,Mumbai,Mumbai,IN,2025-12-05 12:20+05:30,,,AeroDataBox
+2025-12-05,arrival,6E7207,IndiGo,6E,IGO,Canceled,False,False,ATR 72,VT-IYS,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-05 12:50+05:30,,,AeroDataBox
+2025-12-05,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-05 12:50+05:30,,,AeroDataBox
+2025-12-05,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-05 13:00+05:30,,,AeroDataBox
+2025-12-05,departure,6E7163,IndiGo,6E,IGO,Canceled,False,False,ATR 72,VT-IYS,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-05 13:10+05:30,,,AeroDataBox
+2025-12-05,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-05 13:30+05:30,,,AeroDataBox
+2025-12-05,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-05 13:40+05:30,,,AeroDataBox
+2025-12-05,arrival,6E1514,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,VT-ISC,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-05 13:50+05:30,,,AeroDataBox
+2025-12-05,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-05 14:00+05:30,,,AeroDataBox
+2025-12-05,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-05 14:30+05:30,,,AeroDataBox
+2025-12-05,departure,6E1513,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-05 14:50+05:30,,,AeroDataBox
+2025-12-05,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-05 15:05+05:30,,,AeroDataBox
+2025-12-05,arrival,6E7515,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-05 16:00+05:30,,,AeroDataBox
+2025-12-05,departure,6E7684,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-05 16:20+05:30,,,AeroDataBox
+2025-12-05,arrival,6E7301,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-05 17:40+05:30,,,AeroDataBox
+2025-12-05,departure,6E7593,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-05 18:00+05:30,,,AeroDataBox
+2025-12-05,arrival,6E7181,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-05 19:35+05:30,,,AeroDataBox
+2025-12-05,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRF,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-05 19:45+05:30,,,AeroDataBox
+2025-12-05,departure,6E7182,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-05 19:55+05:30,,,AeroDataBox
+2025-12-05,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRF,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-05 20:05+05:30,,,AeroDataBox
+2025-12-05,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-05 21:35+05:30,,,AeroDataBox
+2025-12-05,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-05 21:55+05:30,,,AeroDataBox
+2025-12-06,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRL,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-06 07:30+05:30,,,AeroDataBox
+2025-12-06,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-06 07:35+05:30,,,AeroDataBox
+2025-12-06,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRL,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-06 07:50+05:30,,,AeroDataBox
+2025-12-06,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-06 08:05+05:30,,,AeroDataBox
+2025-12-06,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IJZ,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-06 08:20+05:30,,,AeroDataBox
+2025-12-06,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A321 NEO,VT-IUK,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-06 08:30+05:30,,,AeroDataBox
+2025-12-06,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IJZ,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-06 08:50+05:30,,,AeroDataBox
+2025-12-06,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A321 NEO,VT-IUK,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-06 09:05+05:30,,,AeroDataBox
+2025-12-06,arrival,6E7167,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-06 09:35+05:30,,,AeroDataBox
+2025-12-06,departure,6E7196,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-06 10:00+05:30,,,AeroDataBox
+2025-12-06,arrival,SG24,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-06 11:10+05:30,,,AeroDataBox
+2025-12-06,arrival,6E7185,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-06 11:35+05:30,,,AeroDataBox
+2025-12-06,departure,6E7135,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-06 11:55+05:30,,,AeroDataBox
+2025-12-06,departure,SG23,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-06 12:10+05:30,,,AeroDataBox
+2025-12-06,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-06 12:20+05:30,,,AeroDataBox
+2025-12-06,arrival,6E7207,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRF,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-06 12:50+05:30,,,AeroDataBox
+2025-12-06,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-06 12:50+05:30,,,AeroDataBox
+2025-12-06,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-06 13:00+05:30,,,AeroDataBox
+2025-12-06,departure,6E7163,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRF,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-06 13:10+05:30,,,AeroDataBox
+2025-12-06,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-06 13:40+05:30,,,AeroDataBox
+2025-12-06,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-06 13:55+05:30,,,AeroDataBox
+2025-12-06,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-06 14:00+05:30,,,AeroDataBox
+2025-12-06,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-06 14:30+05:30,,,AeroDataBox
+2025-12-06,arrival,UL139,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-06 14:40+05:30,,,AeroDataBox
+2025-12-06,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-06 15:05+05:30,,,AeroDataBox
+2025-12-06,departure,UL140,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-06 15:40+05:30,,,AeroDataBox
+2025-12-06,arrival,6E7515,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-06 16:00+05:30,,,AeroDataBox
+2025-12-06,departure,6E7684,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-06 16:20+05:30,,,AeroDataBox
+2025-12-06,arrival,6E7301,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-06 17:40+05:30,,,AeroDataBox
+2025-12-06,departure,6E7593,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-06 18:00+05:30,,,AeroDataBox
+2025-12-06,arrival,6E7181,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-06 19:35+05:30,,,AeroDataBox
+2025-12-06,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRL,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-06 19:45+05:30,,,AeroDataBox
+2025-12-06,departure,6E7182,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-06 19:55+05:30,,,AeroDataBox
+2025-12-06,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRL,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-06 20:05+05:30,,,AeroDataBox
+2025-12-06,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-06 21:35+05:30,,,AeroDataBox
+2025-12-06,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-06 21:55+05:30,,,AeroDataBox
+2025-12-07,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRL,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-07 07:30+05:30,,,AeroDataBox
+2025-12-07,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-07 07:35+05:30,,,AeroDataBox
+2025-12-07,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRL,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-07 07:50+05:30,,,AeroDataBox
+2025-12-07,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-07 08:05+05:30,,,AeroDataBox
+2025-12-07,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISK,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-07 08:20+05:30,,,AeroDataBox
+2025-12-07,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,VT-IUM,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-07 08:30+05:30,,,AeroDataBox
+2025-12-07,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISK,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-07 08:50+05:30,,,AeroDataBox
+2025-12-07,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-07 09:05+05:30,,,AeroDataBox
+2025-12-07,arrival,6E7167,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-07 09:35+05:30,,,AeroDataBox
+2025-12-07,departure,6E7196,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-07 10:00+05:30,,,AeroDataBox
+2025-12-07,arrival,SG24,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-07 11:10+05:30,,,AeroDataBox
+2025-12-07,arrival,6E7185,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-07 11:35+05:30,,,AeroDataBox
+2025-12-07,departure,6E7135,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-07 11:55+05:30,,,AeroDataBox
+2025-12-07,departure,SG23,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-07 12:10+05:30,,,AeroDataBox
+2025-12-07,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-07 12:20+05:30,,,AeroDataBox
+2025-12-07,arrival,6E7207,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYH,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-07 12:50+05:30,,,AeroDataBox
+2025-12-07,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-07 12:50+05:30,,,AeroDataBox
+2025-12-07,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-07 13:00+05:30,,,AeroDataBox
+2025-12-07,departure,6E7163,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYH,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-07 13:10+05:30,,,AeroDataBox
+2025-12-07,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-07 13:30+05:30,,,AeroDataBox
+2025-12-07,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-07 13:40+05:30,,,AeroDataBox
+2025-12-07,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-07 14:00+05:30,,,AeroDataBox
+2025-12-07,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-07 14:30+05:30,,,AeroDataBox
+2025-12-07,arrival,UL139,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-07 14:40+05:30,,,AeroDataBox
+2025-12-07,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-07 15:05+05:30,,,AeroDataBox
+2025-12-07,departure,UL140,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-07 15:40+05:30,,,AeroDataBox
+2025-12-07,arrival,6E7515,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-07 16:00+05:30,,,AeroDataBox
+2025-12-07,departure,6E7684,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-07 16:20+05:30,,,AeroDataBox
+2025-12-07,arrival,6E7301,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-07 17:40+05:30,,,AeroDataBox
+2025-12-07,departure,6E7593,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-07 18:00+05:30,,,AeroDataBox
+2025-12-07,arrival,6E7181,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-07 19:35+05:30,,,AeroDataBox
+2025-12-07,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYJ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-07 19:45+05:30,,,AeroDataBox
+2025-12-07,departure,6E7182,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-07 19:55+05:30,,,AeroDataBox
+2025-12-07,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYJ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-07 20:05+05:30,,,AeroDataBox
+2025-12-07,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-07 21:35+05:30,,,AeroDataBox
+2025-12-07,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-07 21:55+05:30,,,AeroDataBox
+2025-12-08,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRR,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-08 07:30+05:30,,,AeroDataBox
+2025-12-08,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-08 07:35+05:30,,,AeroDataBox
+2025-12-08,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRR,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-08 07:50+05:30,,,AeroDataBox
+2025-12-08,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-08 08:05+05:30,,,AeroDataBox
+2025-12-08,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISK,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-08 08:20+05:30,,,AeroDataBox
+2025-12-08,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-08 08:30+05:30,,,AeroDataBox
+2025-12-08,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISK,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-08 08:50+05:30,,,AeroDataBox
+2025-12-08,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-08 09:05+05:30,,,AeroDataBox
+2025-12-08,arrival,6E7167,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-08 09:35+05:30,,,AeroDataBox
+2025-12-08,departure,6E7196,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-08 10:00+05:30,,,AeroDataBox
+2025-12-08,arrival,SG24,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-08 11:10+05:30,,,AeroDataBox
+2025-12-08,arrival,6E7185,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-08 11:35+05:30,,,AeroDataBox
+2025-12-08,departure,6E7135,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-08 11:55+05:30,,,AeroDataBox
+2025-12-08,departure,SG23,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-08 12:10+05:30,,,AeroDataBox
+2025-12-08,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-08 12:20+05:30,,,AeroDataBox
+2025-12-08,arrival,6E7207,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYJ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-08 12:50+05:30,,,AeroDataBox
+2025-12-08,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-08 12:50+05:30,,,AeroDataBox
+2025-12-08,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-08 13:00+05:30,,,AeroDataBox
+2025-12-08,departure,6E7163,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYJ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-08 13:10+05:30,,,AeroDataBox
+2025-12-08,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-08 13:30+05:30,,,AeroDataBox
+2025-12-08,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-08 13:40+05:30,,,AeroDataBox
+2025-12-08,arrival,6E1514,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,VT-IIF,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-08 13:50+05:30,,,AeroDataBox
+2025-12-08,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-08 14:00+05:30,,,AeroDataBox
+2025-12-08,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-08 14:30+05:30,,,AeroDataBox
+2025-12-08,arrival,UL139,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-08 14:40+05:30,,,AeroDataBox
+2025-12-08,departure,6E1513,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-08 14:50+05:30,,,AeroDataBox
+2025-12-08,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-08 15:05+05:30,,,AeroDataBox
+2025-12-08,departure,UL140,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,4R-ABM,CMB,VCBI,Colombo,Colombo,LK,2025-12-08 15:40+05:30,,,AeroDataBox
+2025-12-08,arrival,6E7515,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-08 16:00+05:30,,,AeroDataBox
+2025-12-08,departure,6E7684,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-08 16:20+05:30,,,AeroDataBox
+2025-12-08,arrival,6E7301,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-08 17:40+05:30,,,AeroDataBox
+2025-12-08,departure,6E7593,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-08 18:00+05:30,,,AeroDataBox
+2025-12-08,arrival,6E7181,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-08 19:35+05:30,,,AeroDataBox
+2025-12-08,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRH,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-08 19:45+05:30,,,AeroDataBox
+2025-12-08,departure,6E7182,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-08 19:55+05:30,,,AeroDataBox
+2025-12-08,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRH,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-08 20:05+05:30,,,AeroDataBox
+2025-12-08,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-08 21:35+05:30,,,AeroDataBox
+2025-12-08,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-08 21:55+05:30,,,AeroDataBox
+2025-12-09,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRH,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-09 07:30+05:30,,,AeroDataBox
+2025-12-09,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-09 07:35+05:30,,,AeroDataBox
+2025-12-09,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRH,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-09 07:50+05:30,,,AeroDataBox
+2025-12-09,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,ATR 72,VT-IYK,MAA,VOMM,Chennai,Chennai,IN,2025-12-09 08:05+05:30,,,AeroDataBox
+2025-12-09,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IST,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-09 08:20+05:30,,,AeroDataBox
+2025-12-09,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A321 NEO,VT-IML,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-09 08:30+05:30,,,AeroDataBox
+2025-12-09,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IST,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-09 08:50+05:30,,,AeroDataBox
+2025-12-09,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-09 09:05+05:30,,,AeroDataBox
+2025-12-09,arrival,UL137,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-09 09:15+05:30,,,AeroDataBox
+2025-12-09,arrival,6E7167,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-09 09:35+05:30,,,AeroDataBox
+2025-12-09,departure,6E7196,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-09 10:00+05:30,,,AeroDataBox
+2025-12-09,departure,UL138,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-09 10:15+05:30,,,AeroDataBox
+2025-12-09,arrival,SG24,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-09 11:10+05:30,,,AeroDataBox
+2025-12-09,arrival,6E7185,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-09 11:35+05:30,,,AeroDataBox
+2025-12-09,departure,6E7135,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-09 11:55+05:30,,,AeroDataBox
+2025-12-09,departure,SG23,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-09 12:10+05:30,,,AeroDataBox
+2025-12-09,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-09 12:20+05:30,,,AeroDataBox
+2025-12-09,arrival,6E7207,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYZ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-09 12:50+05:30,,,AeroDataBox
+2025-12-09,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-09 12:50+05:30,,,AeroDataBox
+2025-12-09,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-09 13:00+05:30,,,AeroDataBox
+2025-12-09,departure,6E7163,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYZ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-09 13:10+05:30,,,AeroDataBox
+2025-12-09,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-09 13:40+05:30,,,AeroDataBox
+2025-12-09,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,VT-TQG,MAA,VOMM,Chennai,Chennai,IN,2025-12-09 13:55+05:30,,,AeroDataBox
+2025-12-09,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-09 14:00+05:30,,,AeroDataBox
+2025-12-09,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-09 14:30+05:30,,,AeroDataBox
+2025-12-09,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-09 15:05+05:30,,,AeroDataBox
+2025-12-09,arrival,6E7515,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-09 16:00+05:30,,,AeroDataBox
+2025-12-09,departure,6E7684,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-09 16:20+05:30,,,AeroDataBox
+2025-12-09,arrival,6E7301,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-09 17:40+05:30,,,AeroDataBox
+2025-12-09,departure,6E7593,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-09 18:00+05:30,,,AeroDataBox
+2025-12-09,arrival,6E7181,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-09 19:35+05:30,,,AeroDataBox
+2025-12-09,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYZ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-09 19:45+05:30,,,AeroDataBox
+2025-12-09,departure,6E7182,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-09 19:55+05:30,,,AeroDataBox
+2025-12-09,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYZ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-09 20:05+05:30,,,AeroDataBox
+2025-12-09,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-09 21:35+05:30,,,AeroDataBox
+2025-12-09,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-09 21:55+05:30,,,AeroDataBox
+2025-12-10,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYZ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-10 07:30+05:30,,,AeroDataBox
+2025-12-10,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-10 07:35+05:30,,,AeroDataBox
+2025-12-10,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYZ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-10 07:50+05:30,,,AeroDataBox
+2025-12-10,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-10 08:05+05:30,,,AeroDataBox
+2025-12-10,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 (Sharklets),VT-IFN,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-10 08:20+05:30,,,AeroDataBox
+2025-12-10,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A321 NEO,VT-IUM,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-10 08:30+05:30,,,AeroDataBox
+2025-12-10,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 (Sharklets),VT-IFN,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-10 08:50+05:30,,,AeroDataBox
+2025-12-10,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-10 09:05+05:30,,,AeroDataBox
+2025-12-10,arrival,6E7167,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-10 09:35+05:30,,,AeroDataBox
+2025-12-10,departure,6E7196,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-10 10:00+05:30,,,AeroDataBox
+2025-12-10,arrival,SG24,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-10 11:10+05:30,,,AeroDataBox
+2025-12-10,arrival,6E7185,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-10 11:35+05:30,,,AeroDataBox
+2025-12-10,departure,6E7135,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-10 11:55+05:30,,,AeroDataBox
+2025-12-10,departure,SG23,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-10 12:10+05:30,,,AeroDataBox
+2025-12-10,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ITZ,BOM,VABB,Mumbai,Mumbai,IN,2025-12-10 12:20+05:30,,,AeroDataBox
+2025-12-10,arrival,6E7207,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRS,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-10 12:50+05:30,,,AeroDataBox
+2025-12-10,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-10 12:50+05:30,,,AeroDataBox
+2025-12-10,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-10 13:00+05:30,,,AeroDataBox
+2025-12-10,departure,6E7163,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRS,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-10 13:10+05:30,,,AeroDataBox
+2025-12-10,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,VT-TQK,MAA,VOMM,Chennai,Chennai,IN,2025-12-10 13:30+05:30,,,AeroDataBox
+2025-12-10,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-10 13:40+05:30,,,AeroDataBox
+2025-12-10,arrival,6E1514,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,VT-ISW,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-10 13:50+05:30,,,AeroDataBox
+2025-12-10,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-10 14:00+05:30,,,AeroDataBox
+2025-12-10,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-10 14:30+05:30,,,AeroDataBox
+2025-12-10,arrival,UL139,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-10 14:40+05:30,,,AeroDataBox
+2025-12-10,departure,6E1513,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-10 14:50+05:30,,,AeroDataBox
+2025-12-10,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-10 15:05+05:30,,,AeroDataBox
+2025-12-10,arrival,6E7515,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-10 16:00+05:30,,,AeroDataBox
+2025-12-10,departure,UL140,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,4R-ABN,CMB,VCBI,Colombo,Colombo,LK,2025-12-10 16:20+05:30,,,AeroDataBox
+2025-12-10,departure,6E7684,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-10 16:20+05:30,,,AeroDataBox
+2025-12-10,arrival,6E7301,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-10 17:40+05:30,,,AeroDataBox
+2025-12-10,departure,6E7593,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-10 18:00+05:30,,,AeroDataBox
+2025-12-10,arrival,6E7181,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-10 19:35+05:30,,,AeroDataBox
+2025-12-10,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRE,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-10 19:45+05:30,,,AeroDataBox
+2025-12-10,departure,6E7182,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-10 19:55+05:30,,,AeroDataBox
+2025-12-10,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRE,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-10 20:05+05:30,,,AeroDataBox
+2025-12-10,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-10 21:35+05:30,,,AeroDataBox
+2025-12-10,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-10 21:55+05:30,,,AeroDataBox
+2025-12-11,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYJ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-11 07:30+05:30,,,AeroDataBox
+2025-12-11,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-11 07:35+05:30,,,AeroDataBox
+2025-12-11,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYJ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-11 07:50+05:30,,,AeroDataBox
+2025-12-11,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,ATR 72,VT-IYK,MAA,VOMM,Chennai,Chennai,IN,2025-12-11 08:05+05:30,,,AeroDataBox
+2025-12-11,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-11 08:20+05:30,,,AeroDataBox
+2025-12-11,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-11 08:30+05:30,,,AeroDataBox
+2025-12-11,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-11 08:50+05:30,,,AeroDataBox
+2025-12-11,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-11 09:05+05:30,,,AeroDataBox
+2025-12-11,arrival,6E7167,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-11 09:35+05:30,,,AeroDataBox
+2025-12-11,departure,6E7196,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-11 10:00+05:30,,,AeroDataBox
+2025-12-11,arrival,SG24,SpiceJet,SG,SEJ,Expected,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-11 11:10+05:30,,,AeroDataBox
+2025-12-11,arrival,6E7185,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-11 11:35+05:30,,,AeroDataBox
+2025-12-11,departure,6E7135,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-11 11:55+05:30,,,AeroDataBox
+2025-12-11,departure,SG23,SpiceJet,SG,SEJ,Departed,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-11 12:10+05:30,,,AeroDataBox
+2025-12-11,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-11 12:20+05:30,,,AeroDataBox
+2025-12-11,arrival,6E7207,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRE,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-11 12:50+05:30,,,AeroDataBox
+2025-12-11,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-11 12:50+05:30,,,AeroDataBox
+2025-12-11,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-11 13:00+05:30,,,AeroDataBox
+2025-12-11,departure,6E7163,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRE,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-11 13:10+05:30,,,AeroDataBox
+2025-12-11,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-11 13:30+05:30,,,AeroDataBox
+2025-12-11,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-11 13:40+05:30,,,AeroDataBox
+2025-12-11,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-11 14:00+05:30,,,AeroDataBox
+2025-12-11,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-11 14:30+05:30,,,AeroDataBox
+2025-12-11,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-11 15:05+05:30,,,AeroDataBox
+2025-12-11,arrival,6E7515,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-11 16:00+05:30,,,AeroDataBox
+2025-12-11,departure,6E7684,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-11 16:20+05:30,,,AeroDataBox
+2025-12-11,arrival,6E7301,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-11 17:40+05:30,,,AeroDataBox
+2025-12-11,departure,6E7593,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-11 18:00+05:30,,,AeroDataBox
+2025-12-11,arrival,6E7181,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-11 19:35+05:30,,,AeroDataBox
+2025-12-11,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYJ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-11 19:45+05:30,,,AeroDataBox
+2025-12-11,departure,6E7182,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-11 19:55+05:30,,,AeroDataBox
+2025-12-11,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYJ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-11 20:05+05:30,,,AeroDataBox
+2025-12-11,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-11 21:35+05:30,,,AeroDataBox
+2025-12-11,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-11 21:55+05:30,,,AeroDataBox
+2025-12-12,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYJ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-12 07:30+05:30,,,AeroDataBox
+2025-12-12,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-12 07:35+05:30,,,AeroDataBox
+2025-12-12,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYJ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-12 07:50+05:30,,,AeroDataBox
+2025-12-12,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-12 08:05+05:30,,,AeroDataBox
+2025-12-12,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-12 08:20+05:30,,,AeroDataBox
+2025-12-12,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-12 08:30+05:30,,,AeroDataBox
+2025-12-12,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-12 08:50+05:30,,,AeroDataBox
+2025-12-12,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-12 09:05+05:30,,,AeroDataBox
+2025-12-12,arrival,UL137,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-12 09:15+05:30,,,AeroDataBox
+2025-12-12,arrival,6E7167,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-12 09:35+05:30,,,AeroDataBox
+2025-12-12,departure,6E7196,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-12 10:00+05:30,,,AeroDataBox
+2025-12-12,departure,UL138,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-12 10:15+05:30,,,AeroDataBox
+2025-12-12,arrival,SG24,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-12 11:10+05:30,,,AeroDataBox
+2025-12-12,arrival,6E7185,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-12 11:35+05:30,,,AeroDataBox
+2025-12-12,departure,6E7135,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-12 11:55+05:30,,,AeroDataBox
+2025-12-12,departure,SG23,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-12 12:10+05:30,,,AeroDataBox
+2025-12-12,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISL,BOM,VABB,Mumbai,Mumbai,IN,2025-12-12 12:20+05:30,,,AeroDataBox
+2025-12-12,arrival,6E7207,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRJ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-12 12:50+05:30,,,AeroDataBox
+2025-12-12,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-12 12:50+05:30,,,AeroDataBox
+2025-12-12,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-12 13:00+05:30,,,AeroDataBox
+2025-12-12,departure,6E7163,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRJ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-12 13:10+05:30,,,AeroDataBox
+2025-12-12,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-12 13:30+05:30,,,AeroDataBox
+2025-12-12,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-12 13:40+05:30,,,AeroDataBox
+2025-12-12,arrival,6E1514,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,VT-ISW,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-12 13:50+05:30,,,AeroDataBox
+2025-12-12,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-12 14:00+05:30,,,AeroDataBox
+2025-12-12,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-12 14:30+05:30,,,AeroDataBox
+2025-12-12,departure,6E1513,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-12 14:50+05:30,,,AeroDataBox
+2025-12-12,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-12 15:05+05:30,,,AeroDataBox
+2025-12-12,arrival,6E7515,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-12 16:00+05:30,,,AeroDataBox
+2025-12-12,departure,6E7684,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-12 16:20+05:30,,,AeroDataBox
+2025-12-12,arrival,6E7301,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-12 17:40+05:30,,,AeroDataBox
+2025-12-12,departure,6E7593,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-12 18:00+05:30,,,AeroDataBox
+2025-12-12,arrival,6E7181,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-12 19:35+05:30,,,AeroDataBox
+2025-12-12,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRK,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-12 19:45+05:30,,,AeroDataBox
+2025-12-12,departure,6E7182,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-12 19:55+05:30,,,AeroDataBox
+2025-12-12,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRK,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-12 20:05+05:30,,,AeroDataBox
+2025-12-12,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-12 21:35+05:30,,,AeroDataBox
+2025-12-12,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-12 21:55+05:30,,,AeroDataBox
+2025-12-13,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRK,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-13 07:30+05:30,,,AeroDataBox
+2025-12-13,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-13 07:35+05:30,,,AeroDataBox
+2025-12-13,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRK,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-13 07:50+05:30,,,AeroDataBox
+2025-12-13,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-13 08:05+05:30,,,AeroDataBox
+2025-12-13,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-13 08:20+05:30,,,AeroDataBox
+2025-12-13,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A321 NEO,VT-IUM,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-13 08:30+05:30,,,AeroDataBox
+2025-12-13,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-13 08:50+05:30,,,AeroDataBox
+2025-12-13,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-13 09:05+05:30,,,AeroDataBox
+2025-12-13,arrival,6E7167,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-13 09:35+05:30,,,AeroDataBox
+2025-12-13,departure,6E7196,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-13 10:00+05:30,,,AeroDataBox
+2025-12-13,arrival,SG24,SpiceJet,SG,SEJ,Expected,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-13 11:10+05:30,,,AeroDataBox
+2025-12-13,arrival,6E7185,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-13 11:35+05:30,,,AeroDataBox
+2025-12-13,departure,6E7135,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-13 11:55+05:30,,,AeroDataBox
+2025-12-13,departure,SG23,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-13 12:10+05:30,,,AeroDataBox
+2025-12-13,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IIR,BOM,VABB,Mumbai,Mumbai,IN,2025-12-13 12:20+05:30,,,AeroDataBox
+2025-12-13,arrival,6E7207,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYF,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-13 12:50+05:30,,,AeroDataBox
+2025-12-13,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-13 12:50+05:30,,,AeroDataBox
+2025-12-13,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-13 13:00+05:30,,,AeroDataBox
+2025-12-13,departure,6E7163,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYF,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-13 13:10+05:30,,,AeroDataBox
+2025-12-13,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-13 13:40+05:30,,,AeroDataBox
+2025-12-13,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-13 13:55+05:30,,,AeroDataBox
+2025-12-13,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-13 14:00+05:30,,,AeroDataBox
+2025-12-13,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-13 14:30+05:30,,,AeroDataBox
+2025-12-13,arrival,UL139,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-13 14:40+05:30,,,AeroDataBox
+2025-12-13,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-13 15:05+05:30,,,AeroDataBox
+2025-12-13,departure,UL140,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,4R-ABM,CMB,VCBI,Colombo,Colombo,LK,2025-12-13 15:40+05:30,,,AeroDataBox
+2025-12-13,arrival,6E7515,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-13 16:00+05:30,,,AeroDataBox
+2025-12-13,departure,6E7684,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-13 16:20+05:30,,,AeroDataBox
+2025-12-13,arrival,6E7301,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-13 17:40+05:30,,,AeroDataBox
+2025-12-13,departure,6E7593,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-13 18:00+05:30,,,AeroDataBox
+2025-12-13,arrival,6E7181,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-13 19:35+05:30,,,AeroDataBox
+2025-12-13,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRK,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-13 19:45+05:30,,,AeroDataBox
+2025-12-13,departure,6E7182,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-13 19:55+05:30,,,AeroDataBox
+2025-12-13,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRK,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-13 20:05+05:30,,,AeroDataBox
+2025-12-13,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-13 21:35+05:30,,,AeroDataBox
+2025-12-13,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-13 21:55+05:30,,,AeroDataBox
+2025-12-14,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRK,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-14 07:30+05:30,,,AeroDataBox
+2025-12-14,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-14 07:35+05:30,,,AeroDataBox
+2025-12-14,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRK,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-14 07:50+05:30,,,AeroDataBox
+2025-12-14,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-14 08:05+05:30,,,AeroDataBox
+2025-12-14,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IJX,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-14 08:20+05:30,,,AeroDataBox
+2025-12-14,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A321 NEO,VT-IUM,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-14 08:30+05:30,,,AeroDataBox
+2025-12-14,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IJX,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-14 08:50+05:30,,,AeroDataBox
+2025-12-14,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-14 09:05+05:30,,,AeroDataBox
+2025-12-14,arrival,6E7167,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-14 09:35+05:30,,,AeroDataBox
+2025-12-14,departure,6E7196,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-14 10:00+05:30,,,AeroDataBox
+2025-12-14,arrival,SG24,SpiceJet,SG,SEJ,Expected,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-14 11:10+05:30,,,AeroDataBox
+2025-12-14,arrival,6E7185,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-14 11:35+05:30,,,AeroDataBox
+2025-12-14,departure,6E7135,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-14 11:55+05:30,,,AeroDataBox
+2025-12-14,departure,SG23,SpiceJet,SG,SEJ,Departed,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-14 12:10+05:30,,,AeroDataBox
+2025-12-14,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-14 12:20+05:30,,,AeroDataBox
+2025-12-14,arrival,6E7207,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYI,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-14 12:50+05:30,,,AeroDataBox
+2025-12-14,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-14 12:50+05:30,,,AeroDataBox
+2025-12-14,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-14 13:00+05:30,,,AeroDataBox
+2025-12-14,departure,6E7163,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYI,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-14 13:10+05:30,,,AeroDataBox
+2025-12-14,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-14 13:30+05:30,,,AeroDataBox
+2025-12-14,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-14 13:40+05:30,,,AeroDataBox
+2025-12-14,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-14 14:00+05:30,,,AeroDataBox
+2025-12-14,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-14 14:30+05:30,,,AeroDataBox
+2025-12-14,arrival,UL139,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-14 14:40+05:30,,,AeroDataBox
+2025-12-14,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-14 15:05+05:30,,,AeroDataBox
+2025-12-14,departure,UL140,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,4R-MRE,CMB,VCBI,Colombo,Colombo,LK,2025-12-14 15:40+05:30,,,AeroDataBox
+2025-12-14,arrival,6E7515,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-14 16:00+05:30,,,AeroDataBox
+2025-12-14,departure,6E7684,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-14 16:20+05:30,,,AeroDataBox
+2025-12-14,arrival,6E7301,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-14 17:40+05:30,,,AeroDataBox
+2025-12-14,departure,6E7593,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-14 18:00+05:30,,,AeroDataBox
+2025-12-14,arrival,6E7181,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-14 19:35+05:30,,,AeroDataBox
+2025-12-14,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRJ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-14 19:45+05:30,,,AeroDataBox
+2025-12-14,departure,6E7182,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-14 19:55+05:30,,,AeroDataBox
+2025-12-14,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRJ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-14 20:05+05:30,,,AeroDataBox
+2025-12-14,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-14 21:35+05:30,,,AeroDataBox
+2025-12-14,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-14 21:55+05:30,,,AeroDataBox
+2025-12-15,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYY,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-15 07:30+05:30,,,AeroDataBox
+2025-12-15,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-15 07:35+05:30,,,AeroDataBox
+2025-12-15,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYY,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-15 07:50+05:30,,,AeroDataBox
+2025-12-15,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-15 08:05+05:30,,,AeroDataBox
+2025-12-15,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-15 08:20+05:30,,,AeroDataBox
+2025-12-15,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,VT-IUK,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-15 08:30+05:30,,,AeroDataBox
+2025-12-15,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-15 08:50+05:30,,,AeroDataBox
+2025-12-15,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-15 09:05+05:30,,,AeroDataBox
+2025-12-15,arrival,6E7167,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-15 09:35+05:30,,,AeroDataBox
+2025-12-15,departure,6E7196,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-15 10:00+05:30,,,AeroDataBox
+2025-12-15,arrival,SG24,SpiceJet,SG,SEJ,Expected,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-15 11:10+05:30,,,AeroDataBox
+2025-12-15,arrival,6E7185,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-15 11:35+05:30,,,AeroDataBox
+2025-12-15,departure,6E7135,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-15 11:55+05:30,,,AeroDataBox
+2025-12-15,departure,SG23,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-15 12:10+05:30,,,AeroDataBox
+2025-12-15,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-15 12:20+05:30,,,AeroDataBox
+2025-12-15,arrival,6E7207,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRJ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-15 12:50+05:30,,,AeroDataBox
+2025-12-15,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-15 12:50+05:30,,,AeroDataBox
+2025-12-15,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-15 13:00+05:30,,,AeroDataBox
+2025-12-15,departure,6E7163,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRJ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-15 13:10+05:30,,,AeroDataBox
+2025-12-15,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-15 13:30+05:30,,,AeroDataBox
+2025-12-15,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-15 13:40+05:30,,,AeroDataBox
+2025-12-15,arrival,6E1514,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,VT-ISM,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-15 13:50+05:30,,,AeroDataBox
+2025-12-15,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-15 14:00+05:30,,,AeroDataBox
+2025-12-15,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-15 14:30+05:30,,,AeroDataBox
+2025-12-15,arrival,UL139,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-15 14:40+05:30,,,AeroDataBox
+2025-12-15,departure,6E1513,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-15 14:50+05:30,,,AeroDataBox
+2025-12-15,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-15 15:05+05:30,,,AeroDataBox
+2025-12-15,departure,UL140,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,4R-ABS,CMB,VCBI,Colombo,Colombo,LK,2025-12-15 15:40+05:30,,,AeroDataBox
+2025-12-15,arrival,6E7515,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-15 16:00+05:30,,,AeroDataBox
+2025-12-15,departure,6E7684,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-15 16:20+05:30,,,AeroDataBox
+2025-12-15,arrival,6E7301,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-15 17:40+05:30,,,AeroDataBox
+2025-12-15,departure,6E7593,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-15 18:00+05:30,,,AeroDataBox
+2025-12-15,arrival,6E7181,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-15 19:35+05:30,,,AeroDataBox
+2025-12-15,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYC,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-15 19:45+05:30,,,AeroDataBox
+2025-12-15,departure,6E7182,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-15 19:55+05:30,,,AeroDataBox
+2025-12-15,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYC,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-15 20:05+05:30,,,AeroDataBox
+2025-12-15,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-15 21:35+05:30,,,AeroDataBox
+2025-12-15,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-15 21:55+05:30,,,AeroDataBox
+2025-12-16,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,Airbus A320 (Sharklets),VT-ITU,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-16 07:30+05:30,,,AeroDataBox
+2025-12-16,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-16 07:35+05:30,,,AeroDataBox
+2025-12-16,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,Airbus A320 (Sharklets),VT-ITU,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-16 07:50+05:30,,,AeroDataBox
+2025-12-16,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-16 08:05+05:30,,,AeroDataBox
+2025-12-16,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-16 08:20+05:30,,,AeroDataBox
+2025-12-16,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A321 NEO,VT-IUK,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-16 08:30+05:30,,,AeroDataBox
+2025-12-16,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-16 08:50+05:30,,,AeroDataBox
+2025-12-16,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-16 09:05+05:30,,,AeroDataBox
+2025-12-16,arrival,UL137,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,4R-ABO,CMB,VCBI,Colombo,Colombo,LK,2025-12-16 09:15+05:30,,,AeroDataBox
+2025-12-16,arrival,6E7167,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-16 09:35+05:30,,,AeroDataBox
+2025-12-16,departure,6E7196,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-16 10:00+05:30,,,AeroDataBox
+2025-12-16,departure,UL138,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,4R-ABO,CMB,VCBI,Colombo,Colombo,LK,2025-12-16 10:15+05:30,,,AeroDataBox
+2025-12-16,arrival,SG24,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-16 11:10+05:30,,,AeroDataBox
+2025-12-16,arrival,6E7185,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-16 11:35+05:30,,,AeroDataBox
+2025-12-16,departure,6E7135,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-16 11:55+05:30,,,AeroDataBox
+2025-12-16,departure,SG23,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-16 12:10+05:30,,,AeroDataBox
+2025-12-16,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISY,BOM,VABB,Mumbai,Mumbai,IN,2025-12-16 12:20+05:30,,,AeroDataBox
+2025-12-16,arrival,6E7207,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,BLR,,Bangalor,Bengaluru,IN,2025-12-16 12:50+05:30,,,AeroDataBox
+2025-12-16,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-16 12:50+05:30,,,AeroDataBox
+2025-12-16,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-16 13:00+05:30,,,AeroDataBox
+2025-12-16,departure,6E7163,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,BLR,,Bangalor,Bengaluru,IN,2025-12-16 13:10+05:30,,,AeroDataBox
+2025-12-16,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-16 13:40+05:30,,,AeroDataBox
+2025-12-16,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-16 13:55+05:30,,,AeroDataBox
+2025-12-16,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-16 14:00+05:30,,,AeroDataBox
+2025-12-16,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-16 14:30+05:30,,,AeroDataBox
+2025-12-16,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-16 15:05+05:30,,,AeroDataBox
+2025-12-16,arrival,6E7515,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-16 16:00+05:30,,,AeroDataBox
+2025-12-16,departure,6E7684,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-16 16:20+05:30,,,AeroDataBox
+2025-12-16,arrival,6E7301,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-16 17:40+05:30,,,AeroDataBox
+2025-12-16,departure,6E7593,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-16 18:00+05:30,,,AeroDataBox
+2025-12-16,arrival,6E7181,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-16 19:35+05:30,,,AeroDataBox
+2025-12-16,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRA,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-16 19:45+05:30,,,AeroDataBox
+2025-12-16,departure,6E7182,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-16 19:55+05:30,,,AeroDataBox
+2025-12-16,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRA,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-16 20:05+05:30,,,AeroDataBox
+2025-12-16,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-16 21:35+05:30,,,AeroDataBox
+2025-12-16,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,Airbus A321 NEO,VT-ILQ,MAA,VOMM,Chennai,Chennai,IN,2025-12-16 21:55+05:30,,,AeroDataBox
+2025-12-17,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,Airbus A320 NEO,VT-IIJ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-17 07:30+05:30,,,AeroDataBox
+2025-12-17,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-17 07:35+05:30,,,AeroDataBox
+2025-12-17,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,Airbus A320 NEO,VT-IIJ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-17 07:50+05:30,,,AeroDataBox
+2025-12-17,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-17 08:05+05:30,,,AeroDataBox
+2025-12-17,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISM,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-17 08:20+05:30,,,AeroDataBox
+2025-12-17,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A321 NEO,VT-IUP,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-17 08:30+05:30,,,AeroDataBox
+2025-12-17,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISM,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-17 08:50+05:30,,,AeroDataBox
+2025-12-17,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-17 09:05+05:30,,,AeroDataBox
+2025-12-17,arrival,6E7167,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-17 09:35+05:30,,,AeroDataBox
+2025-12-17,departure,6E7196,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-17 10:00+05:30,,,AeroDataBox
+2025-12-17,arrival,SG24,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-17 11:10+05:30,,,AeroDataBox
+2025-12-17,arrival,6E7185,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-17 11:35+05:30,,,AeroDataBox
+2025-12-17,departure,6E7135,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-17 11:55+05:30,,,AeroDataBox
+2025-12-17,departure,SG23,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-17 12:10+05:30,,,AeroDataBox
+2025-12-17,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IJG,BOM,VABB,Mumbai,Mumbai,IN,2025-12-17 12:20+05:30,,,AeroDataBox
+2025-12-17,arrival,6E7207,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYF,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-17 12:50+05:30,,,AeroDataBox
+2025-12-17,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-17 12:50+05:30,,,AeroDataBox
+2025-12-17,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-17 13:00+05:30,,,AeroDataBox
+2025-12-17,departure,6E7163,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYF,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-17 13:10+05:30,,,AeroDataBox
+2025-12-17,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-17 13:30+05:30,,,AeroDataBox
+2025-12-17,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-17 13:40+05:30,,,AeroDataBox
+2025-12-17,arrival,6E1514,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-17 13:50+05:30,,,AeroDataBox
+2025-12-17,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-17 14:00+05:30,,,AeroDataBox
+2025-12-17,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-17 14:30+05:30,,,AeroDataBox
+2025-12-17,arrival,UL139,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-17 14:40+05:30,,,AeroDataBox
+2025-12-17,departure,6E1513,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-17 14:50+05:30,,,AeroDataBox
+2025-12-17,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-17 15:05+05:30,,,AeroDataBox
+2025-12-17,arrival,6E7515,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-17 16:00+05:30,,,AeroDataBox
+2025-12-17,departure,6E7684,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-17 16:20+05:30,,,AeroDataBox
+2025-12-17,departure,UL140,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,4R-ABO,CMB,VCBI,Colombo,Colombo,LK,2025-12-17 16:20+05:30,,,AeroDataBox
+2025-12-17,arrival,6E7301,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-17 17:40+05:30,,,AeroDataBox
+2025-12-17,departure,6E7593,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-17 18:00+05:30,,,AeroDataBox
+2025-12-17,arrival,6E7181,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-17 19:35+05:30,,,AeroDataBox
+2025-12-17,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYC,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-17 19:45+05:30,,,AeroDataBox
+2025-12-17,departure,6E7182,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-17 19:55+05:30,,,AeroDataBox
+2025-12-17,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYC,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-17 20:05+05:30,,,AeroDataBox
+2025-12-17,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-17 21:35+05:30,,,AeroDataBox
+2025-12-17,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-17 21:55+05:30,,,AeroDataBox
+2025-12-18,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IPH,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-18 07:30+05:30,,,AeroDataBox
+2025-12-18,arrival,6E7183,IndiGo,6E,IGO,Expected,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-18 07:35+05:30,,,AeroDataBox
+2025-12-18,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IPH,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-18 07:50+05:30,,,AeroDataBox
+2025-12-18,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-18 08:05+05:30,,,AeroDataBox
+2025-12-18,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISM,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-18 08:20+05:30,,,AeroDataBox
+2025-12-18,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A321 NEO,VT-IUK,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-18 08:30+05:30,,,AeroDataBox
+2025-12-18,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISM,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-18 08:50+05:30,,,AeroDataBox
+2025-12-18,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-18 09:05+05:30,,,AeroDataBox
+2025-12-18,arrival,SG24,SpiceJet,SG,SEJ,Expected,False,True,Boeing 737 MAX 8,G-MULR,DXB,OMDB,Dubai,Dubai,AE,2025-12-18 11:10+05:30,,,AeroDataBox
+2025-12-18,departure,SG23,SpiceJet,SG,SEJ,Departed,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-18 12:10+05:30,,,AeroDataBox
+2025-12-18,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-18 12:20+05:30,,,AeroDataBox
+2025-12-18,arrival,6E7207,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRR,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-18 12:50+05:30,,,AeroDataBox
+2025-12-18,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-18 12:50+05:30,,,AeroDataBox
+2025-12-18,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-18 13:00+05:30,,,AeroDataBox
+2025-12-18,departure,6E7163,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRR,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-18 13:10+05:30,,,AeroDataBox
+2025-12-18,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-18 13:30+05:30,,,AeroDataBox
+2025-12-18,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-18 13:40+05:30,,,AeroDataBox
+2025-12-18,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-18 14:00+05:30,,,AeroDataBox
+2025-12-18,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-18 14:30+05:30,,,AeroDataBox
+2025-12-18,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-18 15:05+05:30,,,AeroDataBox
+2025-12-18,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRP,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-18 19:45+05:30,,,AeroDataBox
+2025-12-18,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRP,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-18 20:05+05:30,,,AeroDataBox
+2025-12-18,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-18 21:35+05:30,,,AeroDataBox
+2025-12-18,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-18 21:55+05:30,,,AeroDataBox
+2025-12-19,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,Airbus A320 NEO,VT-IZM,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-19 07:30+05:30,,,AeroDataBox
+2025-12-19,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-19 07:35+05:30,,,AeroDataBox
+2025-12-19,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,Airbus A320 NEO,VT-IZM,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-19 07:50+05:30,,,AeroDataBox
+2025-12-19,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-19 08:05+05:30,,,AeroDataBox
+2025-12-19,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IVX,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-19 08:20+05:30,,,AeroDataBox
+2025-12-19,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A321 NEO,VT-IUP,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-19 08:30+05:30,,,AeroDataBox
+2025-12-19,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IVX,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-19 08:50+05:30,,,AeroDataBox
+2025-12-19,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-19 09:05+05:30,,,AeroDataBox
+2025-12-19,arrival,UL137,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-19 09:15+05:30,,,AeroDataBox
+2025-12-19,departure,UL138,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-19 10:15+05:30,,,AeroDataBox
+2025-12-19,arrival,SG24,SpiceJet,SG,SEJ,Expected,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-19 11:10+05:30,,,AeroDataBox
+2025-12-19,departure,SG23,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-19 12:10+05:30,,,AeroDataBox
+2025-12-19,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IID,BOM,VABB,Mumbai,Mumbai,IN,2025-12-19 12:20+05:30,,,AeroDataBox
+2025-12-19,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-19 12:50+05:30,,,AeroDataBox
+2025-12-19,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-19 13:00+05:30,,,AeroDataBox
+2025-12-19,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-19 13:30+05:30,,,AeroDataBox
+2025-12-19,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-19 13:40+05:30,,,AeroDataBox
+2025-12-19,arrival,6E1514,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,VT-ISC,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-19 13:50+05:30,,,AeroDataBox
+2025-12-19,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-19 14:00+05:30,,,AeroDataBox
+2025-12-19,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-19 14:30+05:30,,,AeroDataBox
+2025-12-19,departure,6E1513,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-19 14:50+05:30,,,AeroDataBox
+2025-12-19,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-19 15:05+05:30,,,AeroDataBox
+2025-12-19,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYT,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-19 19:45+05:30,,,AeroDataBox
+2025-12-19,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYT,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-19 20:05+05:30,,,AeroDataBox
+2025-12-19,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-19 21:35+05:30,,,AeroDataBox
+2025-12-19,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IIG,MAA,VOMM,Chennai,Chennai,IN,2025-12-19 21:55+05:30,,,AeroDataBox
+2025-12-20,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IPS,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-20 07:30+05:30,,,AeroDataBox
+2025-12-20,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-20 07:35+05:30,,,AeroDataBox
+2025-12-20,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IPS,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-20 07:50+05:30,,,AeroDataBox
+2025-12-20,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IIG,MAA,VOMM,Chennai,Chennai,IN,2025-12-20 08:05+05:30,,,AeroDataBox
+2025-12-20,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-20 08:20+05:30,,,AeroDataBox
+2025-12-20,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-20 08:30+05:30,,,AeroDataBox
+2025-12-20,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-20 08:50+05:30,,,AeroDataBox
+2025-12-20,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-20 09:05+05:30,,,AeroDataBox
+2025-12-20,arrival,SG24,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-20 11:10+05:30,,,AeroDataBox
+2025-12-20,departure,SG23,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737,G-NOLA,DXB,OMDB,Dubai,Dubai,AE,2025-12-20 12:10+05:30,,,AeroDataBox
+2025-12-20,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IIY,BOM,VABB,Mumbai,Mumbai,IN,2025-12-20 12:20+05:30,,,AeroDataBox
+2025-12-20,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-20 12:50+05:30,,,AeroDataBox
+2025-12-20,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-20 13:00+05:30,,,AeroDataBox
+2025-12-20,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-20 13:40+05:30,,,AeroDataBox
+2025-12-20,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-20 13:55+05:30,,,AeroDataBox
+2025-12-20,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-20 14:00+05:30,,,AeroDataBox
+2025-12-20,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-20 14:30+05:30,,,AeroDataBox
+2025-12-20,arrival,UL139,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-20 14:40+05:30,,,AeroDataBox
+2025-12-20,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-20 15:05+05:30,,,AeroDataBox
+2025-12-20,departure,UL140,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-20 15:40+05:30,,,AeroDataBox
+2025-12-20,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYK,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-20 19:45+05:30,,,AeroDataBox
+2025-12-20,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYK,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-20 20:05+05:30,,,AeroDataBox
+2025-12-20,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-20 21:35+05:30,,,AeroDataBox
+2025-12-20,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,ATR 72,VT-IIG,MAA,VOMM,Chennai,Chennai,IN,2025-12-20 21:55+05:30,,,AeroDataBox
+2025-12-21,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IQA,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-21 07:30+05:30,,,AeroDataBox
+2025-12-21,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-21 07:35+05:30,,,AeroDataBox
+2025-12-21,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IQA,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-21 07:50+05:30,,,AeroDataBox
+2025-12-21,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IZM,MAA,VOMM,Chennai,Chennai,IN,2025-12-21 08:05+05:30,,,AeroDataBox
+2025-12-21,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-21 08:20+05:30,,,AeroDataBox
+2025-12-21,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-21 08:30+05:30,,,AeroDataBox
+2025-12-21,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-21 08:50+05:30,,,AeroDataBox
+2025-12-21,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-21 09:05+05:30,,,AeroDataBox
+2025-12-21,arrival,SG24,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737,,DXB,OMDB,Dubai,Dubai,AE,2025-12-21 11:10+05:30,,,AeroDataBox
+2025-12-21,departure,SG23,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737,,DXB,OMDB,Dubai,Dubai,AE,2025-12-21 12:10+05:30,,,AeroDataBox
+2025-12-21,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-21 12:20+05:30,,,AeroDataBox
+2025-12-21,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-21 12:50+05:30,,,AeroDataBox
+2025-12-21,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-21 13:00+05:30,,,AeroDataBox
+2025-12-21,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-21 13:30+05:30,,,AeroDataBox
+2025-12-21,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-21 13:40+05:30,,,AeroDataBox
+2025-12-21,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-21 14:00+05:30,,,AeroDataBox
+2025-12-21,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-21 14:30+05:30,,,AeroDataBox
+2025-12-21,arrival,UL139,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-21 14:40+05:30,,,AeroDataBox
+2025-12-21,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-21 15:05+05:30,,,AeroDataBox
+2025-12-21,departure,UL140,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,4R-ABO,CMB,VCBI,Colombo,Colombo,LK,2025-12-21 15:40+05:30,,,AeroDataBox
+2025-12-21,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYO,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-21 19:45+05:30,,,AeroDataBox
+2025-12-21,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYO,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-21 20:05+05:30,,,AeroDataBox
+2025-12-21,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-21 21:35+05:30,,,AeroDataBox
+2025-12-21,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISY,MAA,VOMM,Chennai,Chennai,IN,2025-12-21 21:55+05:30,,,AeroDataBox
+2025-12-22,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,Airbus A320 NEO,VT-IIM,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-22 07:30+05:30,,,AeroDataBox
+2025-12-22,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-22 07:35+05:30,,,AeroDataBox
+2025-12-22,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,Airbus A320 NEO,VT-IIM,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-22 07:50+05:30,,,AeroDataBox
+2025-12-22,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISY,MAA,VOMM,Chennai,Chennai,IN,2025-12-22 08:05+05:30,,,AeroDataBox
+2025-12-22,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISX,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-22 08:20+05:30,,,AeroDataBox
+2025-12-22,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A321 NEO,VT-IUM,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-22 08:30+05:30,,,AeroDataBox
+2025-12-22,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISX,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-22 08:50+05:30,,,AeroDataBox
+2025-12-22,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-22 09:05+05:30,,,AeroDataBox
+2025-12-22,arrival,SG24,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,Dubai,AE,2025-12-22 11:10+05:30,,,AeroDataBox
+2025-12-22,departure,SG23,SpiceJet,SG,SEJ,Departed,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,Dubai,AE,2025-12-22 12:10+05:30,,,AeroDataBox
+2025-12-22,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IQK,BOM,VABB,Mumbai,Mumbai,IN,2025-12-22 12:20+05:30,,,AeroDataBox
+2025-12-22,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-22 12:50+05:30,,,AeroDataBox
+2025-12-22,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-22 13:00+05:30,,,AeroDataBox
+2025-12-22,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-22 13:30+05:30,,,AeroDataBox
+2025-12-22,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-22 13:40+05:30,,,AeroDataBox
+2025-12-22,arrival,6E1514,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,VT-ISC,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-22 13:50+05:30,,,AeroDataBox
+2025-12-22,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-22 14:00+05:30,,,AeroDataBox
+2025-12-22,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-22 14:30+05:30,,,AeroDataBox
+2025-12-22,arrival,UL139,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-22 14:40+05:30,,,AeroDataBox
+2025-12-22,departure,6E1513,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-22 14:50+05:30,,,AeroDataBox
+2025-12-22,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-22 15:05+05:30,,,AeroDataBox
+2025-12-22,departure,UL140,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,4R-ABN,CMB,VCBI,Colombo,Colombo,LK,2025-12-22 15:40+05:30,,,AeroDataBox
+2025-12-22,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYK,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-22 19:45+05:30,,,AeroDataBox
+2025-12-22,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYK,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-22 20:05+05:30,,,AeroDataBox
+2025-12-22,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-22 21:35+05:30,,,AeroDataBox
+2025-12-22,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 (Sharklets),VT-IAS,MAA,VOMM,Chennai,Chennai,IN,2025-12-22 21:55+05:30,,,AeroDataBox
+2025-12-23,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,Airbus A320 NEO,VT-IJX,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-23 07:20+05:30,,,AeroDataBox
+2025-12-23,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-23 07:35+05:30,,,AeroDataBox
+2025-12-23,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,Airbus A320 NEO,VT-IJX,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-23 07:50+05:30,,,AeroDataBox
+2025-12-23,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISS,MAA,VOMM,Chennai,Chennai,IN,2025-12-23 08:05+05:30,,,AeroDataBox
+2025-12-23,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IIP,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-23 08:20+05:30,,,AeroDataBox
+2025-12-23,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-23 08:30+05:30,,,AeroDataBox
+2025-12-23,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IIP,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-23 08:50+05:30,,,AeroDataBox
+2025-12-23,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-23 09:05+05:30,,,AeroDataBox
+2025-12-23,arrival,UL137,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-23 09:15+05:30,,,AeroDataBox
+2025-12-23,departure,UL138,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,4R-ABM,CMB,VCBI,Colombo,Colombo,LK,2025-12-23 10:15+05:30,,,AeroDataBox
+2025-12-23,arrival,SG24,SpiceJet,SG,SEJ,Expected,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,Dubai,AE,2025-12-23 11:10+05:30,,,AeroDataBox
+2025-12-23,departure,SG23,SpiceJet,SG,SEJ,Departed,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,Dubai,AE,2025-12-23 12:10+05:30,,,AeroDataBox
+2025-12-23,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IIF,BOM,VABB,Mumbai,Mumbai,IN,2025-12-23 12:20+05:30,,,AeroDataBox
+2025-12-23,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-23 12:50+05:30,,,AeroDataBox
+2025-12-23,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-23 13:00+05:30,,,AeroDataBox
+2025-12-23,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-23 13:30+05:30,,,AeroDataBox
+2025-12-23,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-23 13:55+05:30,,,AeroDataBox
+2025-12-23,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-23 14:00+05:30,,,AeroDataBox
+2025-12-23,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-23 14:30+05:30,,,AeroDataBox
+2025-12-23,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-23 15:05+05:30,,,AeroDataBox
+2025-12-23,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYK,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-23 19:45+05:30,,,AeroDataBox
+2025-12-23,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYK,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-23 20:05+05:30,,,AeroDataBox
+2025-12-23,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-23 21:25+05:30,,,AeroDataBox
+2025-12-23,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,ATR 72,VT-IAS,MAA,VOMM,Chennai,Chennai,IN,2025-12-23 21:55+05:30,,,AeroDataBox
+2025-12-24,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,Airbus A320 NEO,VT-IVX,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-24 07:20+05:30,,,AeroDataBox
+2025-12-24,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-24 07:35+05:30,,,AeroDataBox
+2025-12-24,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,Airbus A320 NEO,VT-IVX,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-24 07:50+05:30,,,AeroDataBox
+2025-12-24,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IXP,MAA,VOMM,Chennai,Chennai,IN,2025-12-24 08:05+05:30,,,AeroDataBox
+2025-12-24,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-24 08:20+05:30,,,AeroDataBox
+2025-12-24,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A321 NEO,VT-IUP,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-24 08:30+05:30,,,AeroDataBox
+2025-12-24,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-24 08:50+05:30,,,AeroDataBox
+2025-12-24,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-24 09:05+05:30,,,AeroDataBox
+2025-12-24,arrival,SG24,SpiceJet,SG,SEJ,Expected,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,Dubai,AE,2025-12-24 11:10+05:30,,,AeroDataBox
+2025-12-24,departure,SG23,SpiceJet,SG,SEJ,Departed,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,Dubai,AE,2025-12-24 12:10+05:30,,,AeroDataBox
+2025-12-24,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IXM,BOM,VABB,Mumbai,Mumbai,IN,2025-12-24 12:20+05:30,,,AeroDataBox
+2025-12-24,arrival,6E7207,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYK,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-24 12:50+05:30,,,AeroDataBox
+2025-12-24,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-24 12:50+05:30,,,AeroDataBox
+2025-12-24,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-24 13:00+05:30,,,AeroDataBox
+2025-12-24,departure,6E7163,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYK,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-24 13:10+05:30,,,AeroDataBox
+2025-12-24,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-24 13:30+05:30,,,AeroDataBox
+2025-12-24,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-24 13:30+05:30,,,AeroDataBox
+2025-12-24,arrival,6E1514,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,VT-ISC,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-24 13:50+05:30,,,AeroDataBox
+2025-12-24,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-24 14:00+05:30,,,AeroDataBox
+2025-12-24,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-24 14:30+05:30,,,AeroDataBox
+2025-12-24,arrival,UL139,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-24 14:40+05:30,,,AeroDataBox
+2025-12-24,departure,6E1513,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-24 14:50+05:30,,,AeroDataBox
+2025-12-24,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-24 15:05+05:30,,,AeroDataBox
+2025-12-24,departure,UL140,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-24 16:20+05:30,,,AeroDataBox
+2025-12-24,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IXV,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-24 19:45+05:30,,,AeroDataBox
+2025-12-24,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IXV,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-24 20:05+05:30,,,AeroDataBox
+2025-12-24,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-24 21:25+05:30,,,AeroDataBox
+2025-12-24,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IIQ,MAA,VOMM,Chennai,Chennai,IN,2025-12-24 21:55+05:30,,,AeroDataBox
+2025-12-25,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,Airbus A320 NEO,VT-ITN,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-25 07:20+05:30,,,AeroDataBox
+2025-12-25,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-25 07:35+05:30,,,AeroDataBox
+2025-12-25,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,Airbus A320 (Sharklets),VT-ITN,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-25 07:50+05:30,,,AeroDataBox
+2025-12-25,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 (Sharklets),VT-IFL,MAA,VOMM,Chennai,Chennai,IN,2025-12-25 08:05+05:30,,,AeroDataBox
+2025-12-25,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISC,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-25 08:20+05:30,,,AeroDataBox
+2025-12-25,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A321 NEO,VT-IUM,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-25 08:30+05:30,,,AeroDataBox
+2025-12-25,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISC,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-25 08:50+05:30,,,AeroDataBox
+2025-12-25,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-25 09:05+05:30,,,AeroDataBox
+2025-12-25,arrival,SG24,SpiceJet,SG,SEJ,Expected,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,Dubai,AE,2025-12-25 11:10+05:30,,,AeroDataBox
+2025-12-25,departure,SG23,SpiceJet,SG,SEJ,Departed,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,Dubai,AE,2025-12-25 12:10+05:30,,,AeroDataBox
+2025-12-25,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IIG,BOM,VABB,Mumbai,Mumbai,IN,2025-12-25 12:20+05:30,,,AeroDataBox
+2025-12-25,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-25 12:50+05:30,,,AeroDataBox
+2025-12-25,arrival,AI2739,Air India,AI,AIC,Expected,False,False,Airbus A320 NEO,VT-TNR,MAA,VOMM,Chennai,Chennai,IN,2025-12-25 13:00+05:30,,,AeroDataBox
+2025-12-25,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-25 13:30+05:30,,,AeroDataBox
+2025-12-25,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-25 13:30+05:30,,,AeroDataBox
+2025-12-25,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-25 14:00+05:30,,,AeroDataBox
+2025-12-25,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-25 14:30+05:30,,,AeroDataBox
+2025-12-25,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-25 15:05+05:30,,,AeroDataBox
+2025-12-25,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYB,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-25 19:45+05:30,,,AeroDataBox
+2025-12-25,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYB,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-25 20:05+05:30,,,AeroDataBox
+2025-12-25,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-25 21:25+05:30,,,AeroDataBox
+2025-12-25,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IIQ,MAA,VOMM,Chennai,Chennai,IN,2025-12-25 21:55+05:30,,,AeroDataBox
+2025-12-26,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,Airbus A320 NEO,VT-IKK,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-26 07:20+05:30,,,AeroDataBox
+2025-12-26,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-26 07:35+05:30,,,AeroDataBox
+2025-12-26,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IKK,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-26 07:50+05:30,,,AeroDataBox
+2025-12-26,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IIQ,MAA,VOMM,Chennai,Chennai,IN,2025-12-26 08:05+05:30,,,AeroDataBox
+2025-12-26,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISV,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-26 08:20+05:30,,,AeroDataBox
+2025-12-26,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-26 08:30+05:30,,,AeroDataBox
+2025-12-26,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISV,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-26 08:50+05:30,,,AeroDataBox
+2025-12-26,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-26 09:05+05:30,,,AeroDataBox
+2025-12-26,arrival,UL137,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-26 09:15+05:30,,,AeroDataBox
+2025-12-26,departure,UL138,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-26 10:15+05:30,,,AeroDataBox
+2025-12-26,arrival,SG24,SpiceJet,SG,SEJ,Expected,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,Dubai,AE,2025-12-26 11:10+05:30,,,AeroDataBox
+2025-12-26,departure,SG23,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,Dubai,AE,2025-12-26 12:10+05:30,,,AeroDataBox
+2025-12-26,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IXJ,BOM,VABB,Mumbai,Mumbai,IN,2025-12-26 12:20+05:30,,,AeroDataBox
+2025-12-26,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-26 12:50+05:30,,,AeroDataBox
+2025-12-26,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-26 13:00+05:30,,,AeroDataBox
+2025-12-26,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-26 13:30+05:30,,,AeroDataBox
+2025-12-26,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-26 13:30+05:30,,,AeroDataBox
+2025-12-26,arrival,6E1514,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 (Sharklets),VT-IFI,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-26 13:50+05:30,,,AeroDataBox
+2025-12-26,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-26 14:00+05:30,,,AeroDataBox
+2025-12-26,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-26 14:30+05:30,,,AeroDataBox
+2025-12-26,departure,6E1513,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-26 14:50+05:30,,,AeroDataBox
+2025-12-26,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-26 15:05+05:30,,,AeroDataBox
+2025-12-26,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYG,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-26 19:45+05:30,,,AeroDataBox
+2025-12-26,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYG,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-26 20:05+05:30,,,AeroDataBox
+2025-12-26,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-26 21:25+05:30,,,AeroDataBox
+2025-12-26,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-26 21:55+05:30,,,AeroDataBox
+2025-12-27,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,Airbus A320 NEO,VT-IVX,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-27 07:20+05:30,,,AeroDataBox
+2025-12-27,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-27 07:35+05:30,,,AeroDataBox
+2025-12-27,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,Airbus A320 NEO,VT-IVX,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-27 07:50+05:30,,,AeroDataBox
+2025-12-27,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 (Sharklets),VT-IFP,MAA,VOMM,Chennai,Chennai,IN,2025-12-27 08:05+05:30,,,AeroDataBox
+2025-12-27,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-27 08:20+05:30,,,AeroDataBox
+2025-12-27,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-27 08:30+05:30,,,AeroDataBox
+2025-12-27,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-27 08:50+05:30,,,AeroDataBox
+2025-12-27,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-27 09:05+05:30,,,AeroDataBox
+2025-12-27,arrival,SG24,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,Dubai,AE,2025-12-27 11:10+05:30,,,AeroDataBox
+2025-12-27,departure,SG23,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,Dubai,AE,2025-12-27 12:10+05:30,,,AeroDataBox
+2025-12-27,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-27 12:20+05:30,,,AeroDataBox
+2025-12-27,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-27 12:50+05:30,,,AeroDataBox
+2025-12-27,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-27 13:00+05:30,,,AeroDataBox
+2025-12-27,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-27 13:30+05:30,,,AeroDataBox
+2025-12-27,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-27 13:55+05:30,,,AeroDataBox
+2025-12-27,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-27 14:00+05:30,,,AeroDataBox
+2025-12-27,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-27 14:30+05:30,,,AeroDataBox
+2025-12-27,arrival,UL139,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-27 14:40+05:30,,,AeroDataBox
+2025-12-27,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-27 15:05+05:30,,,AeroDataBox
+2025-12-27,departure,UL140,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-27 15:40+05:30,,,AeroDataBox
+2025-12-27,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IXZ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-27 19:45+05:30,,,AeroDataBox
+2025-12-27,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IXZ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-27 20:05+05:30,,,AeroDataBox
+2025-12-27,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-27 21:25+05:30,,,AeroDataBox
+2025-12-27,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-27 21:55+05:30,,,AeroDataBox
+2025-12-28,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,Airbus A320 NEO,VT-IVX,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-28 07:20+05:30,,,AeroDataBox
+2025-12-28,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-28 07:35+05:30,,,AeroDataBox
+2025-12-28,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,Airbus A320 NEO,VT-IVX,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-28 07:50+05:30,,,AeroDataBox
+2025-12-28,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-28 08:05+05:30,,,AeroDataBox
+2025-12-28,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 (Sharklets),VT-ITX,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-28 08:20+05:30,,,AeroDataBox
+2025-12-28,arrival,6E2059,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-28 08:30+05:30,,,AeroDataBox
+2025-12-28,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 (Sharklets),VT-ITX,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-28 08:50+05:30,,,AeroDataBox
+2025-12-28,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-28 09:05+05:30,,,AeroDataBox
+2025-12-28,arrival,SG24,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,Dubai,AE,2025-12-28 11:10+05:30,,,AeroDataBox
+2025-12-28,departure,SG23,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,Dubai,AE,2025-12-28 12:10+05:30,,,AeroDataBox
+2025-12-28,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ITZ,BOM,VABB,Mumbai,Mumbai,IN,2025-12-28 12:20+05:30,,,AeroDataBox
+2025-12-28,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-28 12:50+05:30,,,AeroDataBox
+2025-12-28,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-28 13:00+05:30,,,AeroDataBox
+2025-12-28,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-28 13:30+05:30,,,AeroDataBox
+2025-12-28,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-28 13:30+05:30,,,AeroDataBox
+2025-12-28,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-28 14:00+05:30,,,AeroDataBox
+2025-12-28,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-28 14:30+05:30,,,AeroDataBox
+2025-12-28,arrival,UL139,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-28 14:40+05:30,,,AeroDataBox
+2025-12-28,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-28 15:05+05:30,,,AeroDataBox
+2025-12-28,departure,UL140,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-28 15:40+05:30,,,AeroDataBox
+2025-12-28,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRP,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-28 19:45+05:30,,,AeroDataBox
+2025-12-28,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRP,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-28 20:05+05:30,,,AeroDataBox
+2025-12-28,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-28 21:25+05:30,,,AeroDataBox
+2025-12-28,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISM,MAA,VOMM,Chennai,Chennai,IN,2025-12-28 21:55+05:30,,,AeroDataBox
+2025-12-29,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,Airbus A320 (Sharklets),VT-IAN,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-29 07:20+05:30,,,AeroDataBox
+2025-12-29,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-29 07:35+05:30,,,AeroDataBox
+2025-12-29,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,Airbus A320 (Sharklets),VT-IAN,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-29 07:50+05:30,,,AeroDataBox
+2025-12-29,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IID,MAA,VOMM,Chennai,Chennai,IN,2025-12-29 08:05+05:30,,,AeroDataBox
+2025-12-29,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISX,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-29 08:20+05:30,,,AeroDataBox
+2025-12-29,arrival,6E6004,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-29 08:30+05:30,,,AeroDataBox
+2025-12-29,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISX,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-29 08:50+05:30,,,AeroDataBox
+2025-12-29,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-29 09:05+05:30,,,AeroDataBox
+2025-12-29,arrival,SG24,SpiceJet,SG,SEJ,Expected,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,Dubai,AE,2025-12-29 11:10+05:30,,,AeroDataBox
+2025-12-29,departure,SG23,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,Dubai,AE,2025-12-29 12:10+05:30,,,AeroDataBox
+2025-12-29,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-29 12:20+05:30,,,AeroDataBox
+2025-12-29,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-29 12:50+05:30,,,AeroDataBox
+2025-12-29,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-29 13:00+05:30,,,AeroDataBox
+2025-12-29,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-29 13:30+05:30,,,AeroDataBox
+2025-12-29,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-29 13:30+05:30,,,AeroDataBox
+2025-12-29,arrival,6E1514,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-29 13:50+05:30,,,AeroDataBox
+2025-12-29,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-29 14:00+05:30,,,AeroDataBox
+2025-12-29,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-29 14:30+05:30,,,AeroDataBox
+2025-12-29,arrival,UL139,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-29 14:40+05:30,,,AeroDataBox
+2025-12-29,departure,6E1513,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-29 14:50+05:30,,,AeroDataBox
+2025-12-29,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-29 15:05+05:30,,,AeroDataBox
+2025-12-29,departure,UL140,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,4R-ABS,CMB,VCBI,Colombo,Colombo,LK,2025-12-29 15:40+05:30,,,AeroDataBox
+2025-12-29,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IYG,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-29 19:45+05:30,,,AeroDataBox
+2025-12-29,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IYG,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-29 20:05+05:30,,,AeroDataBox
+2025-12-29,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-29 21:25+05:30,,,AeroDataBox
+2025-12-29,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-ISS,MAA,VOMM,Chennai,Chennai,IN,2025-12-29 21:55+05:30,,,AeroDataBox
+2025-12-30,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,Airbus A320 (Sharklets),VT-IAS,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-30 07:20+05:30,,,AeroDataBox
+2025-12-30,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-30 07:35+05:30,,,AeroDataBox
+2025-12-30,departure,6E7257,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 (Sharklets),VT-IAS,BLR,,Bangalor,Bengaluru,IN,2025-12-30 07:50+05:30,,,AeroDataBox
+2025-12-30,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-30 08:05+05:30,,,AeroDataBox
+2025-12-30,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 (Sharklets),VT-IFH,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-30 08:20+05:30,,,AeroDataBox
+2025-12-30,arrival,6E6004,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-30 08:30+05:30,,,AeroDataBox
+2025-12-30,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 (Sharklets),VT-IFH,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-30 08:50+05:30,,,AeroDataBox
+2025-12-30,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-30 09:05+05:30,,,AeroDataBox
+2025-12-30,arrival,UL137,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-30 09:15+05:30,,,AeroDataBox
+2025-12-30,departure,UL138,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-30 10:15+05:30,,,AeroDataBox
+2025-12-30,arrival,SG24,SpiceJet,SG,SEJ,Expected,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,Dubai,AE,2025-12-30 11:10+05:30,,,AeroDataBox
+2025-12-30,departure,SG23,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,Dubai,AE,2025-12-30 12:10+05:30,,,AeroDataBox
+2025-12-30,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-30 12:20+05:30,,,AeroDataBox
+2025-12-30,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-30 12:50+05:30,,,AeroDataBox
+2025-12-30,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-30 13:00+05:30,,,AeroDataBox
+2025-12-30,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-30 13:30+05:30,,,AeroDataBox
+2025-12-30,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-30 13:55+05:30,,,AeroDataBox
+2025-12-30,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-30 14:00+05:30,,,AeroDataBox
+2025-12-30,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-30 14:30+05:30,,,AeroDataBox
+2025-12-30,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-30 15:05+05:30,,,AeroDataBox
+2025-12-30,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IXZ,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-30 19:45+05:30,,,AeroDataBox
+2025-12-30,departure,6E7587,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,BLR,,Bangalor,Bengaluru,IN,2025-12-30 20:05+05:30,,,AeroDataBox
+2025-12-30,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-30 21:25+05:30,,,AeroDataBox
+2025-12-30,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,ATR 72,VT-ISS,MAA,VOMM,Chennai,Chennai,IN,2025-12-30 21:55+05:30,,,AeroDataBox
+2025-12-31,arrival,6E7171,IndiGo,6E,IGO,Expected,False,False,Airbus A320 NEO,VT-IVX,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-31 07:20+05:30,,,AeroDataBox
+2025-12-31,arrival,6E7183,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-31 07:35+05:30,,,AeroDataBox
+2025-12-31,departure,6E7257,IndiGo,6E,IGO,Departed,False,False,Airbus A320 NEO,VT-IVX,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-31 07:50+05:30,,,AeroDataBox
+2025-12-31,departure,6E7194,IndiGo,6E,IGO,Unknown,False,False,ATR 72,VT-ISK,MAA,VOMM,Chennai,Chennai,IN,2025-12-31 08:05+05:30,,,AeroDataBox
+2025-12-31,arrival,6E6467,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-31 08:20+05:30,,,AeroDataBox
+2025-12-31,arrival,6E6004,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-31 08:30+05:30,,,AeroDataBox
+2025-12-31,departure,6E6092,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-31 08:50+05:30,,,AeroDataBox
+2025-12-31,departure,6E2088,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,DEL,VIDP,New Delhi,New Delhi,IN,2025-12-31 09:05+05:30,,,AeroDataBox
+2025-12-31,arrival,SG24,SpiceJet,SG,SEJ,Unknown,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,Dubai,AE,2025-12-31 11:10+05:30,,,AeroDataBox
+2025-12-31,departure,SG23,SpiceJet,SG,SEJ,Departed,False,True,Boeing 737 MAX 8,G-LESO,DXB,OMDB,Dubai,Dubai,AE,2025-12-31 12:10+05:30,,,AeroDataBox
+2025-12-31,arrival,6E6596,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IQF,BOM,VABB,Mumbai,Mumbai,IN,2025-12-31 12:20+05:30,,,AeroDataBox
+2025-12-31,departure,6E420,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,BOM,VABB,Mumbai,Mumbai,IN,2025-12-31 12:50+05:30,,,AeroDataBox
+2025-12-31,arrival,AI2739,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-31 13:00+05:30,,,AeroDataBox
+2025-12-31,arrival,6E7124,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-31 13:30+05:30,,,AeroDataBox
+2025-12-31,departure,AI2740,Air India,AI,AIC,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-31 13:30+05:30,,,AeroDataBox
+2025-12-31,arrival,6E1514,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,VT-ISV,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-31 13:50+05:30,,,AeroDataBox
+2025-12-31,departure,6E7125,IndiGo,6E,IGO,Unknown,False,False,ATR 72,,MAA,VOMM,Chennai,Chennai,IN,2025-12-31 14:00+05:30,,,AeroDataBox
+2025-12-31,arrival,6E6781,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-31 14:30+05:30,,,AeroDataBox
+2025-12-31,arrival,UL139,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-31 14:40+05:30,,,AeroDataBox
+2025-12-31,departure,6E1513,IndiGo,6E,IGO,Unknown,False,True,Airbus A320 NEO,,AUH,OMAA,Abu Dhabi,Abu Dhabi,AE,2025-12-31 14:50+05:30,,,AeroDataBox
+2025-12-31,departure,6E6782,IndiGo,6E,IGO,Unknown,False,False,Airbus A320,,HYD,VOHS,Hyderabad,Hyderabad,IN,2025-12-31 15:05+05:30,,,AeroDataBox
+2025-12-31,departure,UL140,SriLankan,UL,ALK,Unknown,False,True,Airbus A320,,CMB,VCBI,Colombo,Colombo,LK,2025-12-31 16:20+05:30,,,AeroDataBox
+2025-12-31,arrival,6E7586,IndiGo,6E,IGO,Expected,False,False,ATR 72,VT-IRS,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-31 19:45+05:30,,,AeroDataBox
+2025-12-31,departure,6E7587,IndiGo,6E,IGO,Departed,False,False,ATR 72,VT-IRS,BLR,VOBL,Bangalore,Bengaluru,IN,2025-12-31 20:05+05:30,,,AeroDataBox
+2025-12-31,arrival,6E7592,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,,MAA,VOMM,Chennai,Chennai,IN,2025-12-31 21:25+05:30,,,AeroDataBox
+2025-12-31,departure,6E7253,IndiGo,6E,IGO,Unknown,False,False,Airbus A320 NEO,VT-IJZ,MAA,VOMM,Chennai,Chennai,IN,2025-12-31 21:55+05:30,,,AeroDataBox
