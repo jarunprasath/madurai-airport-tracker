@@ -1,18 +1,18 @@
 {
- "calls": 144,
+ "calls": 148,
  "cycle_end": "2026-12-31",
  "cycle_start": "2026-12-01",
  "exhausted": false,
  "headers": {
   "x-ratelimit-api-units-limit": "400",
-  "x-ratelimit-api-units-remaining": "114",
-  "x-ratelimit-api-units-reset": "1265686",
+  "x-ratelimit-api-units-remaining": "104",
+  "x-ratelimit-api-units-reset": "1181451",
   "x-ratelimit-rapid-free-plans-hard-limit-limit": "500000",
-  "x-ratelimit-rapid-free-plans-hard-limit-remaining": "499874",
-  "x-ratelimit-rapid-free-plans-hard-limit-reset": "1265686",
+  "x-ratelimit-rapid-free-plans-hard-limit-remaining": "499977",
+  "x-ratelimit-rapid-free-plans-hard-limit-reset": "1181451",
   "x-ratelimit-requests-limit": "1600",
-  "x-ratelimit-requests-remaining": "1463",
-  "x-ratelimit-requests-reset": "1265686"
+  "x-ratelimit-requests-remaining": "1467",
+  "x-ratelimit-requests-reset": "1181451"
  },
  "history": [
   {
